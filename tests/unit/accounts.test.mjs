@@ -1,0 +1,7 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {typescriptLoader} from '../helpers/load-ts.mjs';
+const auth=typescriptLoader()('lib/password.ts');
+test('usernames normalize width and case, accept Arabic, and reject unsafe or malformed names',()=>{assert.equal(auth.username('  ＴＥＳＴＥＲ_1  '),'tester_1');assert.equal(auth.username('تجربة_١'),'تجربة_١');for(const value of ['ab','a'.repeat(31),'hello world','-hello','<script>','user@example.test',null])assert.throws(()=>auth.username(value))});
+test('password boundaries reject invalid values without changing valid passwords',()=>{for(const value of [null,12345678,'short','x'.repeat(129)])assert.throws(()=>auth.checkPassword(value));for(const value of ['12345678','x'.repeat(128),' كلمة مرور قوية '])assert.equal(auth.checkPassword(value),value)});
+test('passwords use unique salts and never verify a wrong password or malformed hash',async()=>{const password='Fixture-only!42',a=await auth.passwordHash(password),b=await auth.passwordHash(password);assert.notEqual(a,b);assert.ok(!a.includes(password));assert.match(a,/^pbkdf2\$100000\$[a-f0-9]{32}\$[a-f0-9]{64}$/);assert.equal(await auth.verifyPassword(password,a),true);assert.equal(await auth.verifyPassword('Wrong-password',a),false);for(const bad of ['',password,'pbkdf2$1$salt$hash','sha256$hash'])assert.equal(await auth.verifyPassword(password,bad),false);assert.equal(await auth.verifyPassword(null,a),false)});

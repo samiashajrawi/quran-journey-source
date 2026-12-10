@@ -1,0 +1,906 @@
+[
+  {
+    "id": "002f82ab-1045-5465-9d38-8f95225785fc",
+    "surah": 1,
+    "title": "Learn the Quran for children : Surat 001 Al-Fatihah (The Opening)",
+    "url": "https://www.youtube.com/watch?v=Pkz8BZUQ9a4",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "b4a91aa4-0898-573c-b7ba-69eedea395d0",
+    "surah": 2,
+    "title": "Learn the Quran for children : Surat 002 Al-Baqarah (The Cow)",
+    "url": "https://www.youtube.com/watch?v=-R2Bkmkw7GQ",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "f8f0b000-4969-5393-bff6-d70cc36ea07d",
+    "surah": 3,
+    "title": "Learn the Quran for children : Surat 003 Al-'Imran (The Family of Amran)",
+    "url": "https://www.youtube.com/watch?v=6Wy9T4alvJE",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "e9cb7b16-c1bc-542f-ad26-e5e7ee144f5d",
+    "surah": 4,
+    "title": "Learn the Quran for children : Surat 004 An-Nisa' (The Women)",
+    "url": "https://www.youtube.com/watch?v=uaPmOBlvOjc",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "c5d63f2b-62bd-5328-84cd-b53a9f6306c3",
+    "surah": 5,
+    "title": "Learn the Quran for children : Surat 005 Al-Ma'idah (The Food)",
+    "url": "https://www.youtube.com/watch?v=TS3cIv2ZAN4",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "69a62c2c-dd6a-5517-bbaf-ccf1da474aef",
+    "surah": 6,
+    "title": "Learn the Quran for children : Surat 006 Al-An'am (The Cattle)",
+    "url": "https://www.youtube.com/watch?v=N9-V6njw15I",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "97962842-a56a-5feb-b1a1-b9e6130e4763",
+    "surah": 7,
+    "title": "Learn the Quran for children : Surat 007 Al-A'raf",
+    "url": "https://www.youtube.com/watch?v=AG67JNlF5C0",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "8b3fcc8a-6fd7-5bc9-85b9-13e0dbbdec10",
+    "surah": 8,
+    "title": "Learn the Quran for children : Surat 008 Al-Anfal (The Spoils of War)",
+    "url": "https://www.youtube.com/watch?v=ffj3ZeFSBpo",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "ec39f470-09b9-53b8-bf43-a40f3ed61e46",
+    "surah": 9,
+    "title": "Learn the Quran for children : Surat 009 At-Tawba  (The Repentance)",
+    "url": "https://www.youtube.com/watch?v=AwV1xMEAtDw",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "b9ce40cb-048e-590b-b434-86aee844331f",
+    "surah": 10,
+    "title": "Learn the Quran for children : Surat 010 Yunus (Jonah)",
+    "url": "https://www.youtube.com/watch?v=6uRAyYOm1Vw",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "c9670f6c-6643-5bf5-a68b-729dcb86e557",
+    "surah": 11,
+    "title": "Learn the Quran for children : Surat 011 Hud (Hud)",
+    "url": "https://www.youtube.com/watch?v=s8AlPmg73fU",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "2743c8bf-b354-5fbf-977e-31fa78d6c6d4",
+    "surah": 12,
+    "title": "Learn the Quran for children : Surat 012 Yusuf (Joseph)",
+    "url": "https://www.youtube.com/watch?v=RhI7xAis1F4",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "d712de7c-355a-5194-bd3b-98cf27d7d322",
+    "surah": 13,
+    "title": "Learn the Quran for children : Surat 013 Ar-Ra'd (The Thunder)",
+    "url": "https://www.youtube.com/watch?v=T1MwbvhQKQY",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "7d212b18-e901-5674-ace4-563121f55332",
+    "surah": 14,
+    "title": "Learn the Quran for children : Surat 014 Ibrahim (Abraham)",
+    "url": "https://www.youtube.com/watch?v=43-RXTuKmhw",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "70ceda7f-9de0-5259-8d27-c37805279ff5",
+    "surah": 15,
+    "title": "Learn the Quran for children : Surat 015 Al-Hijr (The Rock)",
+    "url": "https://www.youtube.com/watch?v=GMgdZt6un5I",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "1a974729-46db-5b87-9d7e-a0f489610523",
+    "surah": 16,
+    "title": "Learn the Quran for children : Surat 016 An-Nahl (The Bee)",
+    "url": "https://www.youtube.com/watch?v=VaCwHhdaW2c",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "49342129-5dac-529e-8e05-d6e075c6a754",
+    "surah": 17,
+    "title": "Learn the Quran for children : Surat 017 Al-Isra (The Night Journey)",
+    "url": "https://www.youtube.com/watch?v=5AkEKtoYOB8",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "42d76205-f5dc-531c-b1a6-5e1d514faa9b",
+    "surah": 18,
+    "title": "Learn the Quran for children : Surat 018 Al-Kahf (The Cave)",
+    "url": "https://www.youtube.com/watch?v=qyGYzMn3IvQ",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "0a758a45-ed0e-5093-8602-6661073b0717",
+    "surah": 19,
+    "title": "Learn the Quran for children : Surat 019 Maryam (Mary)",
+    "url": "https://www.youtube.com/watch?v=T-Ta14sqokM",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "aacf979c-bb79-59f1-8fd2-276b0ee88505",
+    "surah": 20,
+    "title": "Learn the Quran for children : Surat 020 Ta-Ha",
+    "url": "https://www.youtube.com/watch?v=W3OUlLI__ho",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "097b514b-23fe-5314-867a-c742c6604e1f",
+    "surah": 21,
+    "title": "Learn the Quran for children : Surat 021 Al-Anbiya (The Prophets)",
+    "url": "https://www.youtube.com/watch?v=saZF1-l9NaY",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "a044c22b-516a-5267-80a7-afd45b9c48f3",
+    "surah": 22,
+    "title": "Learn the Quran for children : Surat 022 Al-Hajj (The Pilgrimage)",
+    "url": "https://www.youtube.com/watch?v=96CjBa_EpRM",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "93e17957-24a0-5b44-943b-1376e446a2ee",
+    "surah": 23,
+    "title": "Learn the Quran for children : Surat 023 Al-Muminun (The Believers)",
+    "url": "https://www.youtube.com/watch?v=V2SFfj9l_TY",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "9d3d2717-c2c1-5f93-8657-cc72ae3264a5",
+    "surah": 24,
+    "title": "Learn the Quran for children : Surat 024 An-Noor (The Light)",
+    "url": "https://www.youtube.com/watch?v=LgpIOJ-f5jU",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "8ac7aa82-b21a-5180-b350-09aa73110fa7",
+    "surah": 25,
+    "title": "Learn the Quran for children : Surat 025 Al-Furqan (The Criterion, The Standard)",
+    "url": "https://www.youtube.com/watch?v=XvbvYMAZ4K4",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "bce68d68-7d76-587c-a431-a5e13bf58f9a",
+    "surah": 26,
+    "title": "Learn the Quran for children : Surat 026 Ash-Shu'ara (The Poets)",
+    "url": "https://www.youtube.com/watch?v=oTxFo3mY9y8",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "fecc823a-1e6f-53df-aead-bf3aacdcfcbc",
+    "surah": 27,
+    "title": "Learn the Quran for children : Surat 027 An-Naml (The Ant, The Ants)",
+    "url": "https://www.youtube.com/watch?v=XLcT68kQSBU",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "822adbc0-76d7-5932-8d6a-89626192cb2f",
+    "surah": 28,
+    "title": "Learn the Quran for children : Surat 028 Al-Qisas (The Stories)",
+    "url": "https://www.youtube.com/watch?v=alfZArZQA0k",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "a3a879c4-f5f3-5e91-b7d5-26d1dcca2263",
+    "surah": 29,
+    "title": "Learn the Quran for children : Surat 029 Al-Ankabut (The Spider)",
+    "url": "https://www.youtube.com/watch?v=_ye6khS9wTI",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "30680cfa-d680-5cb3-9604-d424b5e8d611",
+    "surah": 30,
+    "title": "Learn the Quran for children : Surat 030 Ar-Rum (The Romans)",
+    "url": "https://www.youtube.com/watch?v=MMFwq9HAIzU",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "6b7a4c5d-bd6d-5c0c-98fd-3f98800ada1f",
+    "surah": 31,
+    "title": "Learn the Quran for children : Surat 031 Luqman (Luqman)",
+    "url": "https://www.youtube.com/watch?v=oCg3WO77VAI",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "cebae542-9d04-5f27-8b69-b2e76c64d445",
+    "surah": 32,
+    "title": "Learn the Quran for children : Surat 032 As-Sajda (The Prostration)",
+    "url": "https://www.youtube.com/watch?v=0q5nt_P71hw",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "80d54bb0-b5a3-5222-ad32-119e9f5ab30d",
+    "surah": 33,
+    "title": "Learn the Quran for children : Surat 033 Al-Ahzab (The Clans, The Coalition)",
+    "url": "https://www.youtube.com/watch?v=84xrsV0_Mbg",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "e7d39394-91ca-5c19-949d-b9c3ff531ce0",
+    "surah": 34,
+    "title": "Learn the Quran for children : Surat 034 Saba",
+    "url": "https://www.youtube.com/watch?v=RXhrhjzgfOI",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "c6f885fb-ffa7-5b48-8e44-3d48edea8864",
+    "surah": 36,
+    "title": "Learn the Quran for children : Surat 036 Ya-Seen",
+    "url": "https://www.youtube.com/watch?v=4JKNV4z5DVI",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "5aa4c1bf-7e65-5312-8bef-e99f842e0787",
+    "surah": 37,
+    "title": "Learn the Quran for children : Surat 037 As-Saaffat (The Ranks)",
+    "url": "https://www.youtube.com/watch?v=CQtbZZL6as0",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "6002c3d4-2434-503c-8857-7c066c4fc555",
+    "surah": 38,
+    "title": "Learn the Quran for children : Surat 038 Sad",
+    "url": "https://www.youtube.com/watch?v=lsthQ7dyyj4",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "125a8dc8-f0c0-5de0-bc8e-d0e590b2cabf",
+    "surah": 39,
+    "title": "Learn the Quran for children : Surat 039 Az-Zumar (The Troops, Throngs)",
+    "url": "https://www.youtube.com/watch?v=IkSE8y9ltR8",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "60f89c0d-03bb-5aaa-ba1d-d5ac413577a7",
+    "surah": 40,
+    "title": "Learn the Quran for children : Surat 040 Ghafir (The Forgiver)",
+    "url": "https://www.youtube.com/watch?v=aTzYmk9j9i8",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "c6e3fd6c-1434-539d-9608-c81f0474ed27",
+    "surah": 41,
+    "title": "Learn the Quran for children : Surat 041 Fussilat (Explained In Detail)",
+    "url": "https://www.youtube.com/watch?v=wit2mc33Y6E",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "84478b91-b55d-5fe5-bbdc-47557dd07e3d",
+    "surah": 42,
+    "title": "Learn the Quran for children : Surat 042 Ash-Shura (Consultation)",
+    "url": "https://www.youtube.com/watch?v=JQrnPvljt94",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "0ba2eabd-b32a-5cb2-89ee-9471a01dafd5",
+    "surah": 43,
+    "title": "Learn the Quran for children : Surat 043 Az-Zukhruf (Ornaments Of Gold, Luxury)",
+    "url": "https://www.youtube.com/watch?v=ZEElsWCi0bI",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "24f7b981-00ec-58df-971a-be839e334b7a",
+    "surah": 44,
+    "title": "Learn the Quran for children : Surat 044 Ad-Dukhan (Smoke)",
+    "url": "https://www.youtube.com/watch?v=0A_LeXAE9zQ",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "9ed6c436-d1e0-5984-8cf3-64bfefb36c36",
+    "surah": 45,
+    "title": "Learn the Quran for children : Surat 045 Al-Jathiya (Crouching)",
+    "url": "https://www.youtube.com/watch?v=dGCoboXNYAo",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "5d88a29f-5bf7-5a24-9b52-862c7ad86512",
+    "surah": 46,
+    "title": "Learn the Quran for children : Surat 046 Al-Ahqaf (The Dunes)",
+    "url": "https://www.youtube.com/watch?v=LWW6yaDwSU8",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "aa211fc0-df3d-5f49-a751-43c2dffe7ee8",
+    "surah": 47,
+    "title": "Learn the Quran for children : Surat 047 Muhammad",
+    "url": "https://www.youtube.com/watch?v=iONrIbf8_5Q",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "d6fd2cb5-a29d-5cef-8ce8-34b7701db301",
+    "surah": 48,
+    "title": "Learn the Quran for children : Surat 048 Al-Fath (Victory, Conquest)",
+    "url": "https://www.youtube.com/watch?v=0p8T3vKQKq8",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "5dff458b-4cbb-5990-b3c7-f22e0e85c220",
+    "surah": 49,
+    "title": "Learn the Quran for children : Surat 049 Al-Hujraat (The Apartments)",
+    "url": "https://www.youtube.com/watch?v=jRZx0otzir8",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "90d9fea5-2633-5f4a-8ac3-d7ad1079b793",
+    "surah": 50,
+    "title": "Learn the Quran for children : Surat 050 Qaf",
+    "url": "https://www.youtube.com/watch?v=FgS561598U4",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "7ca9e93a-8e11-5d9c-9d81-55e2ac6b9010",
+    "surah": 51,
+    "title": "Learn the Quran for children : Surat 051 Adh-Dhariyat (The Winnowing Winds)",
+    "url": "https://www.youtube.com/watch?v=N4ntCqoUsYY",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "8f807c04-90b0-53e6-854c-f318dd3a25af",
+    "surah": 52,
+    "title": "Learn the Quran for children : Surat 052 At-Tur (The Mount At Tur)",
+    "url": "https://www.youtube.com/watch?v=uxeSkxtZU5I",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "bb0cdc3d-0a69-5ae3-a4b8-69477768a339",
+    "surah": 53,
+    "title": "Learn the Quran for children : Surat 053 An-Najm (The Star)",
+    "url": "https://www.youtube.com/watch?v=yrJurOVcH8U",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "141b09b4-9bc7-54c5-bfc0-96047ad84fe7",
+    "surah": 54,
+    "title": "Learn the Quran for children : Surat 054 Al-Qamar (The Moon)",
+    "url": "https://www.youtube.com/watch?v=g7OiBjU4j3Y",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "9a619199-f290-5e7d-8fad-00d53948126d",
+    "surah": 55,
+    "title": "Learn the Quran for children : Surat 055 Ar-Rahman (The Beneficent)",
+    "url": "https://www.youtube.com/watch?v=ieB1fh7dRqM",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "cfb7462d-07e9-5e73-9394-bfad952e89eb",
+    "surah": 56,
+    "title": "Learn the Quran for children : Surat 056 Al-Waqi'ah (The Event)",
+    "url": "https://www.youtube.com/watch?v=Km6Ua1F1EMk",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "e0a2ca7a-7892-5f26-9d33-aeea103cd6da",
+    "surah": 57,
+    "title": "Learn the Quran for children : Surat 057 Al-Hadid (Iron)",
+    "url": "https://www.youtube.com/watch?v=ygPc-L5O9IA",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "6797d03b-abd0-57c5-89a1-4fc26215c805",
+    "surah": 58,
+    "title": "Learn the Quran for children : Surat 058 Al-Mujadilah (The Pleading Woman)",
+    "url": "https://www.youtube.com/watch?v=2eBiUK8tsMg",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "b154b8a9-1423-5127-9c08-e89602c302dd",
+    "surah": 59,
+    "title": "Learn the Quran for children : Surat 059 Al-Hashr (The Banishment)",
+    "url": "https://www.youtube.com/watch?v=27InDVnkA1M",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "1d16c84e-e19c-5a65-bc1e-011111ccf444",
+    "surah": 60,
+    "title": "Learn the Quran for children : Surat 060 Al-Mumtahanah (The Woman who is Examined)",
+    "url": "https://www.youtube.com/watch?v=TndJBuqGdRo",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "fdc319fd-3517-5c91-b6dc-41b5122a8a05",
+    "surah": 61,
+    "title": "Learn the Quran for children : Surat 061 As-Saff (The Ranks)",
+    "url": "https://www.youtube.com/watch?v=GEbbsz5Vaps",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "51a684c9-321c-5b37-8a91-a8b6b0550780",
+    "surah": 62,
+    "title": "Learn the Quran for children : Surat 062 Al-Jumu'ah (The Congregation)",
+    "url": "https://www.youtube.com/watch?v=OQskfj1i2Bs",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "12e6c8f3-f2b6-5419-b2fe-0361222f965b",
+    "surah": 63,
+    "title": "Learn the Quran for children : Surat 063 Al-Munafiqun (The Hypocrites)",
+    "url": "https://www.youtube.com/watch?v=gVEjXgBbd8c",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "e0cc3d83-291a-5c34-bb9e-d372cba34a7c",
+    "surah": 64,
+    "title": "Learn the Quran for children : Surat 064 At-Taghabun (The Manifestation of Losses)",
+    "url": "https://www.youtube.com/watch?v=Hluu0v4rDZw",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "a69b1ae0-176e-5efd-9e8b-f5de9bf3cca4",
+    "surah": 65,
+    "title": "Learn the Quran for children : Surat 065 At-Talaq (Divorce)",
+    "url": "https://www.youtube.com/watch?v=beDYcy_3pLs",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "c1886a9d-d067-540e-8c04-1c8c1a81f428",
+    "surah": 66,
+    "title": "Learn the Quran for children : Surat 066 At-Tahrim (The Prohibition)",
+    "url": "https://www.youtube.com/watch?v=e3O0VrXcsGE",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "1cb615f4-2dd0-5042-9d2d-1b1b6b07b256",
+    "surah": 67,
+    "title": "Learn the Quran for children : Surat 067 Al-Mulk (The Kingdom)",
+    "url": "https://www.youtube.com/watch?v=8gNwINto4iU",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "6b84fb01-b3fb-5d8d-85a2-d7f21ac5ee50",
+    "surah": 68,
+    "title": "Learn the Quran for children : Surat 068 Al-Qalam (The Pen)",
+    "url": "https://www.youtube.com/watch?v=ZLCDnthiciw",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "7518481a-79d3-5a7c-985f-4f4c56fac84f",
+    "surah": 69,
+    "title": "Learn the Quran for children : Surat 069 Al-Haqqah (The Sure Truth)",
+    "url": "https://www.youtube.com/watch?v=dAxQF-BuZx4",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "7df235b1-a1f1-5de3-9f67-cce20296d768",
+    "surah": 70,
+    "title": "Learn the Quran for children : Surat 070 Al-Ma'arij (The Ways of Ascent)",
+    "url": "https://www.youtube.com/watch?v=h2ieZXQWOhM",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "ca378bf1-043d-5a58-9b12-0b8aec840288",
+    "surah": 71,
+    "title": "Learn the Quran for children : Surat 071 Nuh (Noah)",
+    "url": "https://www.youtube.com/watch?v=UMCSOY5qFKI",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "ec619830-e521-5eb2-9fdb-ee51fd39037c",
+    "surah": 72,
+    "title": "Learn the Quran for children : Surat 072 Al-Jinn (The Jinn)",
+    "url": "https://www.youtube.com/watch?v=O4Q1wy06LG8",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "f579fb61-dd52-5f2c-9071-f859a476fb08",
+    "surah": 73,
+    "title": "Learn the Quran for children : Surat 073 Al-Muzzammil (The One Covering Himself)",
+    "url": "https://www.youtube.com/watch?v=B_LjRNvGFCg",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "a38d9b40-c76e-59ef-b920-a6c251bda49a",
+    "surah": 74,
+    "title": "Learn the Quran for children : Surat 074 Al-Muddaththir (The One Wrapping Himself Up)",
+    "url": "https://www.youtube.com/watch?v=ndX8FUZf6EQ",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "5788f5e4-2052-5d71-8278-9704ea66f054",
+    "surah": 75,
+    "title": "Learn the Quran for children : Surat 075 Al-Qiyamah (The Resurrection)",
+    "url": "https://www.youtube.com/watch?v=ThQmLnEgOrg",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "848b300a-32be-564b-9063-9ddb5c82fb33",
+    "surah": 76,
+    "title": "Learn the Quran for children : Surat 076 Al-Insan (The Man)",
+    "url": "https://www.youtube.com/watch?v=LbpHbduUGnk",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "c7eadc12-f3c7-5af1-8f69-e718a1f3e455",
+    "surah": 77,
+    "title": "Learn the Quran for children : Surat 077 Al-Mursalat (Those Sent Forth)",
+    "url": "https://www.youtube.com/watch?v=4mjKge6V1Xw",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "9a6633f3-7b48-58b2-b83f-4fe568a3b3fa",
+    "surah": 78,
+    "title": "Learn the Quran for children : Surat 078 An-Naba' (The Announcement)",
+    "url": "https://www.youtube.com/watch?v=VL9pcyoo0PI",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "c3b1005c-a689-5ba9-9c30-cc93851f4a15",
+    "surah": 79,
+    "title": "Learn the Quran for children : Surat 079 An-Nazi'at (Those Who Yearn)",
+    "url": "https://www.youtube.com/watch?v=wUps720-1Lw",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "3b5648ed-bab8-5edc-a291-d530bccd27d7",
+    "surah": 80,
+    "title": "Learn the Quran for children : Surat 080 'Abasa (He Frowned)",
+    "url": "https://www.youtube.com/watch?v=l08xlhCrkps",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "0b3b5d60-9055-52ad-b0ce-4ee589cdd37f",
+    "surah": 81,
+    "title": "Learn the Quran for children : Surat 081 At-Takwir (The Folding Up)",
+    "url": "https://www.youtube.com/watch?v=r7qtx52vyD0",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "0e3bafb4-9738-5c4f-b82e-14d2d8e34184",
+    "surah": 82,
+    "title": "Learn the Quran for children : Surat 082 Al-Infitar (The Cleaving)",
+    "url": "https://www.youtube.com/watch?v=czSRCYB9VD0",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "36d4a883-eacb-55e6-98a0-69e249430af5",
+    "surah": 83,
+    "title": "Learn the Quran for children : Surat 083 At-Tatfif (Default in Duty)",
+    "url": "https://www.youtube.com/watch?v=TuzcXsUnZWA",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "656b1e6a-1af5-593b-87d2-6620ad11e9c4",
+    "surah": 84,
+    "title": "Learn the Quran for children : Surat 084 Al-Inshiqaq (The Bursting Asunder)",
+    "url": "https://www.youtube.com/watch?v=ymSCHCc1vJk",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "3efd3be2-6e7b-53ae-853f-c16e78b3e358",
+    "surah": 85,
+    "title": "Learn the Quran for children : Surat 085 Al-Buruj (The Stars)",
+    "url": "https://www.youtube.com/watch?v=hMwGTLXfwKk",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "52400f28-8656-5ade-bb9d-5a4d01427e28",
+    "surah": 86,
+    "title": "Learn the Quran for children : Surat 086 At-Tariq (The Comer by Night)",
+    "url": "https://www.youtube.com/watch?v=hoJjrR0x9Xs",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "068e372b-871b-5ad0-9a15-821f35cddeb8",
+    "surah": 87,
+    "title": "Learn the Quran for children : Surat 087 Al-A'la (The Most High)",
+    "url": "https://www.youtube.com/watch?v=hiv_fOigRL0",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "e7985421-40a0-5bec-98e5-34cf874dcacb",
+    "surah": 88,
+    "title": "Learn the Quran for children : Surat 088 Al-Ghashiyah (The Overwhelming Event)",
+    "url": "https://www.youtube.com/watch?v=gb2EcJpqqQw",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "7efda192-183a-5299-8f32-45c96eead63a",
+    "surah": 89,
+    "title": "Learn the Quran for children : Surat 089 Al-Fajr (The Daybreak)",
+    "url": "https://www.youtube.com/watch?v=cw87snagLt4",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "bef47972-4e9c-5d56-b61b-89ee28bd3fac",
+    "surah": 90,
+    "title": "Learn the Quran for children : Surat 090 Al-Balad (The City)",
+    "url": "https://www.youtube.com/watch?v=QMzDlZOgXas",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "87d8f265-8220-5e40-9e17-cf3a4d5d4e56",
+    "surah": 91,
+    "title": "Learn the Quran for children : Surat 091 Ash-Shams (The Sun)",
+    "url": "https://www.youtube.com/watch?v=pZPzdlUBICI",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "811d738b-3e3d-59ff-9be0-ace61fda60b3",
+    "surah": 92,
+    "title": "Learn the Quran for children : Surat 092 Al-Lail (The Night)",
+    "url": "https://www.youtube.com/watch?v=ozBzs6o7ARU",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "5131cbf9-0494-5c18-a30d-89664a362cd7",
+    "surah": 93,
+    "title": "Learn the Quran for children : Surat 093 Ad-Duha (The Brightness of the Day)",
+    "url": "https://www.youtube.com/watch?v=XXro0uwKWFc",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "4b0b65de-40bc-5483-801e-aa36288517ea",
+    "surah": 94,
+    "title": "Learn the Quran for children : Surat 094 Al-Inshirah (The Expansion)",
+    "url": "https://www.youtube.com/watch?v=SDs5Lr8ll4Y",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "fe772800-26f9-593e-a419-5d88f69df7b2",
+    "surah": 95,
+    "title": "Learn the Quran for children : Surat 095 At-Tin (The Fig)",
+    "url": "https://www.youtube.com/watch?v=V-Jlolil_yo",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "c6b81a4d-2c4f-5a36-833d-0a1e66e40061",
+    "surah": 96,
+    "title": "Learn the Quran for children : Surat 096 Al-'Alaq (The Clot)",
+    "url": "https://www.youtube.com/watch?v=D3SJVNp1ki4",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "9c837712-c4ce-59d2-ba6b-fa1e733784d1",
+    "surah": 97,
+    "title": "Learn the Quran for children : Surat 097 Al-Qadr (The Majesty)",
+    "url": "https://www.youtube.com/watch?v=tQhRld5K3j8",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "7f5a8f81-d9d2-5ead-96a0-aa3e84796059",
+    "surah": 98,
+    "title": "Learn the Quran for children : Surat 098 Al-Bayyinah (The Clear Evidence)",
+    "url": "https://www.youtube.com/watch?v=RLGnCgSzcvM",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "9dd8f481-79b8-5f7a-a1f3-81008ab96c8b",
+    "surah": 99,
+    "title": "Learn the Quran for children : Surat 099 Al-Zilzal (The Shaking)",
+    "url": "https://www.youtube.com/watch?v=jWHUo26y9pw",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "1b718be7-c098-5325-9e08-284b9028c7fa",
+    "surah": 100,
+    "title": "Learn the Quran for children : Surat 100 Al-'Adiyat (The Assaulters)",
+    "url": "https://www.youtube.com/watch?v=83H-jASRQcg",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "723ea9a7-51a0-5d72-86e0-61353d6b04b4",
+    "surah": 101,
+    "title": "Learn the Quran for children : Surat 101 Al-Qari'ah (The Calamity)",
+    "url": "https://www.youtube.com/watch?v=a1SR5SKRJSQ",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "d96d78b4-a396-5b60-81ed-fa92ff29fa5f",
+    "surah": 102,
+    "title": "Learn the Quran for children : Surat 102 At-Takathur (The Abundance of Wealth)",
+    "url": "https://www.youtube.com/watch?v=Ae-C9A2yWqI",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "fb3fffca-9278-5381-ac35-f7769814aa38",
+    "surah": 103,
+    "title": "Learn the Quran for children : Surat 103 Al-'Asr (The Time)",
+    "url": "https://www.youtube.com/watch?v=VkHg42m55Cg",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "894344a9-22b4-5045-b9ea-b23fbd9d097f",
+    "surah": 104,
+    "title": "Learn the Quran for children : Surat 104 Al-Humazah (The Slanderer)",
+    "url": "https://www.youtube.com/watch?v=xlFG_RjAzfo",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "e95ac1cc-885c-5b4c-95e5-19814e109306",
+    "surah": 105,
+    "title": "Learn the Quran for children : Surat 105 Al-Fil (The Elephant)",
+    "url": "https://www.youtube.com/watch?v=FEtWmfb4DyM",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "c6e6dfbf-de66-5bc6-9929-b7a16616eded",
+    "surah": 106,
+    "title": "Learn the Quran for children : Surat 106 Al-Quraish (The Quraish)",
+    "url": "https://www.youtube.com/watch?v=4pW6SxyZec8",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "6dac00ef-0c84-5164-ad90-113eb110d39d",
+    "surah": 107,
+    "title": "Learn the Quran for children : Surat 107 Al-Ma'un (Acts of Kindness)",
+    "url": "https://www.youtube.com/watch?v=_K9MQ8f47b4",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "712125ca-dd8a-5aed-a423-5ccc1b6b3ba9",
+    "surah": 108,
+    "title": "Learn the Quran for children : Surat 108 Al-Kauthar (The Abundance of Good)",
+    "url": "https://www.youtube.com/watch?v=_zS2mNYOqXk",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "6420d7f1-fd75-514b-ab9c-58be5e80937c",
+    "surah": 109,
+    "title": "Learn the Quran for children : Surat 109 Al-Kafirun (The Disbelievers)",
+    "url": "https://www.youtube.com/watch?v=newLV_iHO_U",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "5e1c639b-fbc9-5caa-881a-f4a5dcfaee9d",
+    "surah": 110,
+    "title": "Learn the Quran for children : Surat 110 An-Nasr (The Help)",
+    "url": "https://www.youtube.com/watch?v=1HAdwUVMQS8",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "0646a560-9ef0-5480-bae3-5b998baf2173",
+    "surah": 111,
+    "title": "Learn the Quran for children : Surat 111 Al-Lahab (The Flame)",
+    "url": "https://www.youtube.com/watch?v=q4C9tNLbCBI",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "b63841b1-fc33-5e81-a600-abb2ee02e882",
+    "surah": 112,
+    "title": "Learn the Quran for children : Surat 112 Al-Ikhlas (The Unity)",
+    "url": "https://www.youtube.com/watch?v=wbTiMy1OROk",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "4bda5a97-6531-59b8-bc93-18f37730809e",
+    "surah": 113,
+    "title": "Learn the Quran for children : Surat 113 Al-Falaq (The Dawn)",
+    "url": "https://www.youtube.com/watch?v=LZDWSNkjo1Y",
+    "language": "Arabic",
+    "type": "Practice"
+  },
+  {
+    "id": "a9abc476-24ba-5391-beab-6d0fd5b813da",
+    "surah": 114,
+    "title": "Learn the Quran for children : Surat 114 An-Nas (The Men)",
+    "url": "https://www.youtube.com/watch?v=ZHHClLBAjjM",
+    "language": "Arabic",
+    "type": "Practice"
+  }
+]
