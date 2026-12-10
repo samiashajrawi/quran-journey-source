@@ -51,3 +51,15 @@ yarn-error.log*
 
 # Keep the sanitized template in source control
 !.env.example
+
+# Additional sensitive files
+*.key
+*.p12
+*.pfx
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
